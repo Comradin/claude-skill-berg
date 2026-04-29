@@ -1,0 +1,17 @@
+{
+  "name": "berg",
+  "version": "0.1.0",
+  "description": "Skill for using the berg CLI — the Codeberg/Forgejo command-line tool. Covers pull requests, issues, and non-interactive usage patterns.",
+  "author": {
+    "name": "Marcus Franke"
+  },
+  "keywords": [
+    "codeberg",
+    "forgejo",
+    "git",
+    "pull-requests",
+    "issues",
+    "berg"
+  ],
+  "license": "MIT"
+}
